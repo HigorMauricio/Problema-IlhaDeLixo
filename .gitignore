@@ -1,0 +1,41 @@
+# Build artifacts
+*.o
+*.obj
+*.exe
+*.out
+IlhaDeLixo
+
+# Build directories
+/build/
+/bin/
+
+# Dependency / generated files
+*.d
+*.a
+*.lib
+*.so
+*.dll
+*.pdb
+
+# Coverage, logs, core dumps
+coverage/
+*.log
+core
+*.stackdump
+*.gcda
+*.gcno
+
+# Editor/IDE
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Misc
+Makefile~
